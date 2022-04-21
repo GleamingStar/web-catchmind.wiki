@@ -17,6 +17,7 @@
 - ec2 
   - AWS Cli configure
   - AWS Codedeploy 설치
+- S3
 - AWS CodeDeploy
 ###
 ### 에러
